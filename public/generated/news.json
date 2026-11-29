@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-11-28T16:30:30.078Z",
+  "generated_at": "2026-11-29T00:58:46.606Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is pa",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "pubDate": "2026-11-28T18:54:58.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
       "description": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need ",
@@ -112,16 +122,6 @@
       "pubDate": "Wed, 25 Nov 2026 16:47:14 +0000",
       "image": "",
       "source": "Ars Technica",
-      "category": "General"
-    },
-    {
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "description": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case ",
-      "readTime": "1 min read",
-      "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "pubDate": "2026-11-25T16:00:59.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ear-note-nothing.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
       "category": "General"
     }
   ]
