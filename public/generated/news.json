@@ -1,15 +1,65 @@
 {
-  "generated_at": "2026-12-10T19:06:10.216Z",
+  "generated_at": "2026-12-11T09:56:27.682Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
     {
-      "title": "Why Open Models Matter, and When Should Teams Customize Them",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "description": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new M",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "pubDate": "2026-12-11T09:07:13.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "description": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major s",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "pubDate": "2026-12-10T21:59:56.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "description": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the U",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "pubDate": "2026-12-10T21:28:16.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "description": "Panos Panay hints at smart glasses and various form factors.",
+      "readTime": "1 min read",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "pubDate": "Thu, 10 Dec 2026 19:48:22 +0000",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "General"
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "description": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gem",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "pubDate": "2026-12-10T19:29:32.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
       "description": "",
       "readTime": "1 min read",
-      "link": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-      "pubDate": "Thu, 10 Dec 2026 18:37:56 GMT",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "pubDate": "Thu, 10 Dec 2026 19:15:09 GMT",
       "image": "",
       "source": "Hugging Face",
       "category": "General"
@@ -32,6 +82,16 @@
       "pubDate": "Thu, 10 Dec 2026 17:25:57 +0000",
       "image": "",
       "source": "Ars Technica",
+      "category": "General"
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "description": "",
+      "readTime": "1 min read",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "pubDate": "Thu, 10 Dec 2026 17:06:40 +0000",
+      "image": "",
+      "source": "Google DeepMind",
       "category": "General"
     },
     {
@@ -62,66 +122,6 @@
       "pubDate": "Thu, 10 Dec 2026 15:00:00 GMT",
       "image": "",
       "source": "OpenAI",
-      "category": "General"
-    },
-    {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "description": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT)",
-      "readTime": "61 min read",
-      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "pubDate": "2026-12-10T15:00:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "readTime": "1 min read",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "image": "",
-      "source": "OpenAI",
-      "category": "General"
-    },
-    {
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "description": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters.\t\n\nEarlier this week, I stood outside of the New York Public Library, yelling over the blare of taxi",
-      "readTime": "1 min read",
-      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "pubDate": "2026-12-10T14:00:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "pubDate": "Thu, 10 Dec 2026 09:18:08 GMT",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "General"
-    },
-    {
-      "title": "Phonon TTS now speaks 15 languages",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://huggingface.co/blog/phonon-15-languages",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "General"
-    },
-    {
-      "title": "Accelerating Color’s beta development with open models",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://huggingface.co/blog/color-speech",
-      "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "image": "",
-      "source": "Hugging Face",
       "category": "General"
     }
   ]
