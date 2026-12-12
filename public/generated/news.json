@@ -1,9 +1,39 @@
 {
-  "generated_at": "2026-12-12T04:53:27.940Z",
+  "generated_at": "2026-12-12T23:33:41.557Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "description": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked seve",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "pubDate": "2026-12-12T19:13:02.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "description": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.\nIn a new technical report and blog p",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "pubDate": "2026-12-12T17:24:57.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "description": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were ",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "pubDate": "2026-12-12T12:00:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
+      "source": "The Verge",
+      "category": "General"
+    },
     {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
       "description": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.\nSynthID is ",
@@ -92,36 +122,6 @@
       "pubDate": "2026-12-11T09:07:13.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "readTime": "1 min read",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "image": "",
-      "source": "OpenAI",
-      "category": "General"
-    },
-    {
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://huggingface.co/blog/training-swarms-part-2",
-      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "image": "",
-      "source": "Hugging Face",
-      "category": "General"
-    },
-    {
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://huggingface.co/blog/hf-s3ream",
-      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "image": "",
-      "source": "Hugging Face",
       "category": "General"
     }
   ]
