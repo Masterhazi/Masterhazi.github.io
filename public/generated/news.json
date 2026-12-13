@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:33:41.557Z",
+  "generated_at": "2026-12-13T10:58:52.535Z",
   "summary": "",
   "insight": "",
   "highlights": [],
@@ -85,16 +85,6 @@
       "category": "General"
     },
     {
-      "title": "Easing power grid congestion",
-      "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "readTime": "1 min read",
-      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "pubDate": "Fri, 11 Dec 2026 14:59:34 +0000",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "General"
-    },
-    {
       "title": "Meta’s Muse Charm is a little too cute",
       "description": "Aw, just look at that guy.\t\n\nThe Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for.\nI mean, I do know",
       "readTime": "1 min read",
@@ -122,6 +112,16 @@
       "pubDate": "2026-12-11T09:07:13.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "readTime": "1 min read",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "image": "",
+      "source": "OpenAI",
       "category": "General"
     }
   ]
