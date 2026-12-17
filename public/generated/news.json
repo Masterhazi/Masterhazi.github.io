@@ -1,9 +1,49 @@
 {
-  "generated_at": "2026-12-17T04:00:57.993Z",
+  "generated_at": "2026-12-17T14:46:42.388Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "description": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your acc",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "pubDate": "2026-12-17T13:30:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "description": "Experts explain why open models don’t work quite like open source software.",
+      "readTime": "1 min read",
+      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "pubDate": "Thu, 17 Dec 2026 12:00:05 +0000",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "General"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "description": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve it",
+      "readTime": "1 min read",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "pubDate": "Thu, 17 Dec 2026 09:40:09 +0000",
+      "image": "",
+      "source": "MIT Technology Review",
+      "category": "General"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "readTime": "1 min read",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "image": "",
+      "source": "OpenAI",
+      "category": "General"
+    },
     {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "description": "US tech firms found Russian recruiters using their AI and social media tools.",
@@ -82,46 +122,6 @@
       "pubDate": "Wed, 16 Dec 2026 13:30:00 +0000",
       "image": "",
       "source": "MIT Technology Review",
-      "category": "General"
-    },
-    {
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerfu",
-      "readTime": "1 min read",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "pubDate": "2026-12-16T13:13:06.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "Making data security an advantage in the AI era",
-      "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to ex",
-      "readTime": "1 min read",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
-      "image": "",
-      "source": "MIT Technology Review",
-      "category": "General"
-    },
-    {
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "description": "Skydive is a good listener.\t\n\nI'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm ",
-      "readTime": "1 min read",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "pubDate": "2026-12-16T13:00:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "Hugging Face Memo Series",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "pubDate": "Wed, 16 Dec 2026 12:20:44 GMT",
-      "image": "",
-      "source": "Hugging Face",
       "category": "General"
     }
   ]
