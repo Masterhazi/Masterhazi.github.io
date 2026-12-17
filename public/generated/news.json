@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-16T20:39:10.859Z",
+  "generated_at": "2026-12-17T04:00:57.993Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "pubDate": "Wed, 16 Dec 2026 20:03:38 +0000",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "General"
-    },
     {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
       "description": "US tech firms found Russian recruiters using their AI and social media tools.",
@@ -65,16 +55,6 @@
       "category": "General"
     },
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "pubDate": "Wed, 16 Dec 2026 16:00:35 +0000",
-      "image": "",
-      "source": "Google DeepMind",
-      "category": "General"
-    },
-    {
       "title": "Photoshop and Lightroom will let you disable generative AI",
       "description": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that ",
       "readTime": "1 min read",
@@ -122,6 +102,26 @@
       "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
       "image": "",
       "source": "MIT Technology Review",
+      "category": "General"
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "description": "Skydive is a good listener.\t\n\nI'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm ",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "pubDate": "2026-12-16T13:00:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "description": "",
+      "readTime": "1 min read",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "pubDate": "Wed, 16 Dec 2026 12:20:44 GMT",
+      "image": "",
+      "source": "Hugging Face",
       "category": "General"
     }
   ]
