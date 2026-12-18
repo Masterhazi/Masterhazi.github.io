@@ -1,9 +1,49 @@
 {
-  "generated_at": "2026-12-17T20:12:08.548Z",
+  "generated_at": "2026-12-18T03:24:09.021Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI cou",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "pubDate": "2026-12-18T02:01:55.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "description": "",
+      "readTime": "1 min read",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "pubDate": "Thu, 17 Dec 2026 22:51:03 GMT",
+      "image": "",
+      "source": "Hugging Face",
+      "category": "General"
+    },
+    {
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redi",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "pubDate": "2026-12-17T21:56:23.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "description": "OpenAI canceled plans to unveil the gadget this year.",
+      "readTime": "1 min read",
+      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "pubDate": "Thu, 17 Dec 2026 21:45:45 +0000",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "General"
+    },
     {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "description": "",
@@ -82,46 +122,6 @@
       "pubDate": "2026-12-17T15:00:00.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "description": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your acc",
-      "readTime": "1 min read",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "pubDate": "2026-12-17T13:30:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "description": "Experts explain why open models don’t work quite like open source software.",
-      "readTime": "1 min read",
-      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "pubDate": "Thu, 17 Dec 2026 12:00:05 +0000",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "General"
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "description": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve it",
-      "readTime": "1 min read",
-      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "pubDate": "Thu, 17 Dec 2026 09:40:09 +0000",
-      "image": "",
-      "source": "MIT Technology Review",
-      "category": "General"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "readTime": "1 min read",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "image": "",
-      "source": "OpenAI",
       "category": "General"
     }
   ]
