@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-18T03:24:09.021Z",
+  "generated_at": "2026-12-18T10:13:24.416Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "description": "",
+      "readTime": "1 min read",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "pubDate": "Fri, 18 Dec 2026 05:00:13 GMT",
+      "image": "",
+      "source": "Hugging Face",
+      "category": "General"
+    },
     {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI cou",
@@ -12,16 +22,6 @@
       "pubDate": "2026-12-18T02:01:55.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "pubDate": "Thu, 17 Dec 2026 22:51:03 GMT",
-      "image": "",
-      "source": "Hugging Face",
       "category": "General"
     },
     {
