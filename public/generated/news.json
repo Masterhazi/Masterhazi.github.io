@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-20T09:51:04.815Z",
+  "generated_at": "2026-12-20T16:35:37.014Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "description": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\t\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that h",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "pubDate": "2026-12-20T11:59:15.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
     {
       "title": "The year AI got better, and the backlash got worse",
       "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.\nThis w",
@@ -110,16 +120,6 @@
       "readTime": "1 min read",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "pubDate": "Fri, 18 Dec 2026 11:30:00 GMT",
-      "image": "",
-      "source": "OpenAI",
-      "category": "General"
-    },
-    {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "readTime": "1 min read",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
       "image": "",
       "source": "OpenAI",
       "category": "General"
