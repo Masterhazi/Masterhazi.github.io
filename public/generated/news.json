@@ -1,9 +1,39 @@
 {
-  "generated_at": "2026-12-22T15:27:24.833Z",
+  "generated_at": "2026-12-22T21:11:29.692Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a b",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "pubDate": "2026-12-22T19:43:10.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "readTime": "1 min read",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "image": "",
+      "source": "OpenAI",
+      "category": "General"
+    },
+    {
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "description": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "readTime": "1 min read",
+      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "pubDate": "Tue, 22 Dec 2026 17:20:26 +0000",
+      "image": "",
+      "source": "Ars Technica",
+      "category": "General"
+    },
     {
       "title": "Bringing real-time security oversight to AI agents",
       "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
@@ -22,6 +52,16 @@
       "pubDate": "2026-12-22T13:27:18.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "readTime": "1 min read",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "pubDate": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "image": "",
+      "source": "OpenAI",
       "category": "General"
     },
     {
@@ -82,46 +122,6 @@
       "pubDate": "Mon, 21 Dec 2026 21:08:03 +0000",
       "image": "",
       "source": "Ars Technica",
-      "category": "General"
-    },
-    {
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "description": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "readTime": "1 min read",
-      "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "pubDate": "Mon, 21 Dec 2026 20:29:59 +0000",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "General"
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more tha",
-      "readTime": "1 min read",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "pubDate": "Mon, 21 Dec 2026 19:26:41 +0000",
-      "image": "",
-      "source": "MIT Technology Review",
-      "category": "General"
-    },
-    {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the b",
-      "readTime": "1 min read",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "pubDate": "2026-12-21T19:00:00.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "pubDate": "Mon, 21 Dec 2026 18:12:39 GMT",
-      "image": "",
-      "source": "Hugging Face",
       "category": "General"
     }
   ]
