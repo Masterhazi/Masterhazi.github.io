@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-22T21:11:29.692Z",
+  "generated_at": "2026-12-23T04:12:10.171Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members ",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "pubDate": "2026-12-22T22:54:35.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
     {
       "title": "Mathematicians challenge OpenAI to show its receipts",
       "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a b",
@@ -32,16 +42,6 @@
       "pubDate": "Tue, 22 Dec 2026 17:20:26 +0000",
       "image": "",
       "source": "Ars Technica",
-      "category": "General"
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "readTime": "1 min read",
-      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "pubDate": "Tue, 22 Dec 2026 14:02:46 +0000",
-      "image": "",
-      "source": "Google DeepMind",
       "category": "General"
     },
     {
