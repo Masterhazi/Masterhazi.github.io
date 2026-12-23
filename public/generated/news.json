@@ -1,9 +1,49 @@
 {
-  "generated_at": "2026-12-23T04:12:10.171Z",
+  "generated_at": "2026-12-23T15:23:35.723Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "Friend’s AI pendant is now $999 per month",
+      "description": "Who can put a price on friendship? | Image: Friend\t\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously ",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "pubDate": "2026-12-23T14:03:21.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "description": "This probably isn’t what Meta meant by facial blurring.\t\n\nLast month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "pubDate": "2026-12-23T12:30:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "No human in the loop",
+      "description": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus\nImagine you are a newly enrolled elementary grad",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "pubDate": "2026-12-23T12:00:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "This $99 phone has a vibe-codable OS",
+      "description": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "pubDate": "2026-12-23T10:39:56.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
     {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members ",
@@ -82,46 +122,6 @@
       "pubDate": "Tue, 22 Dec 2026 10:00:00 +0000",
       "image": "",
       "source": "MIT Technology Review",
-      "category": "General"
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "readTime": "1 min read",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "image": "",
-      "source": "OpenAI",
-      "category": "General"
-    },
-    {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of t",
-      "readTime": "1 min read",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "pubDate": "2026-12-21T23:05:26.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "description": "Developers are turning free data export into shareable cards.",
-      "readTime": "1 min read",
-      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "pubDate": "Mon, 21 Dec 2026 21:44:38 +0000",
-      "image": "",
-      "source": "Ars Technica",
-      "category": "General"
-    },
-    {
-      "title": "When AI can outthink us, what still makes humans special?",
-      "description": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "readTime": "1 min read",
-      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "pubDate": "Mon, 21 Dec 2026 21:08:03 +0000",
-      "image": "",
-      "source": "Ars Technica",
       "category": "General"
     }
   ]
