@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-27T10:51:47.977Z",
+  "generated_at": "2026-12-27T17:39:36.125Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "description": "",
+      "readTime": "1 min read",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "pubDate": "Sun, 27 Dec 2026 14:50:31 +0000",
+      "image": "",
+      "source": "Google DeepMind",
+      "category": "General"
+    },
     {
       "title": "Jensen Huang and the dark side of the founder myth",
       "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But ",
@@ -112,16 +122,6 @@
       "pubDate": "2026-12-23T16:07:21.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "US AI regulations, from principles to (a lack of) actions",
-      "description": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "readTime": "1 min read",
-      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "pubDate": "Wed, 23 Dec 2026 16:01:07 +0000",
-      "image": "",
-      "source": "Ars Technica",
       "category": "General"
     }
   ]
