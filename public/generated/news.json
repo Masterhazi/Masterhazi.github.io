@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-29T02:42:44.249Z",
+  "generated_at": "2026-12-29T11:53:03.252Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the ",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "pubDate": "2026-12-29T11:11:29.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
     {
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Tr",
@@ -52,16 +62,6 @@
       "pubDate": "2026-12-28T12:00:00.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge",
-      "category": "General"
-    },
-    {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "description": "",
-      "readTime": "1 min read",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "pubDate": "Sun, 27 Dec 2026 14:50:31 +0000",
-      "image": "",
-      "source": "Google DeepMind",
       "category": "General"
     },
     {
