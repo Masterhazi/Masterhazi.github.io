@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:21:42.442Z",
+  "generated_at": "2026-12-29T02:42:44.249Z",
   "summary": "",
   "insight": "",
   "highlights": [],
@@ -52,6 +52,16 @@
       "pubDate": "2026-12-28T12:00:00.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "description": "",
+      "readTime": "1 min read",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "pubDate": "Sun, 27 Dec 2026 14:50:31 +0000",
+      "image": "",
+      "source": "Google DeepMind",
       "category": "General"
     },
     {
@@ -112,16 +122,6 @@
       "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
       "image": "",
       "source": "MIT Technology Review",
-      "category": "General"
-    },
-    {
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "description": "Without good prompts, AI writes too many words too quickly.",
-      "readTime": "1 min read",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "pubDate": "Wed, 23 Dec 2026 18:30:32 +0000",
-      "image": "",
-      "source": "Ars Technica",
       "category": "General"
     }
   ]
