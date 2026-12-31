@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-31T11:47:19.438Z",
+  "generated_at": "2026-12-31T19:17:43.606Z",
   "summary": "",
   "insight": "",
   "highlights": [],
   "articles": [
+    {
+      "title": "2026’s biggest power play",
+      "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local ut",
+      "readTime": "1 min read",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "pubDate": "2026-12-31T12:00:00.000Z",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "source": "The Verge",
+      "category": "General"
+    },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with th",
@@ -42,6 +52,16 @@
       "pubDate": "2026-12-30T11:00:48.000Z",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
       "source": "The Verge",
+      "category": "General"
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "description": "",
+      "readTime": "1 min read",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "pubDate": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "image": "",
+      "source": "Hugging Face",
       "category": "General"
     },
     {
@@ -95,16 +115,6 @@
       "category": "General"
     },
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Tr",
-      "readTime": "1 min read",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "pubDate": "2026-12-28T15:13:10.000Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "source": "The Verge",
-      "category": "General"
-    },
-    {
       "title": "2026 was the year that AI changed security forever",
       "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
       "readTime": "1 min read",
@@ -112,16 +122,6 @@
       "pubDate": "Mon, 28 Dec 2026 13:00:38 +0000",
       "image": "",
       "source": "Ars Technica",
-      "category": "General"
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "description": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some qu",
-      "readTime": "1 min read",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "image": "",
-      "source": "MIT Technology Review",
       "category": "General"
     }
   ]
